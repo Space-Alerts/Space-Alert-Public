@@ -4,8 +4,8 @@
     "peak_value": 0.0
   },
   "kp": {
-    "last_alert_time": "2026-12-24T07:55:28.883492+00:00",
-    "peak_value": 5.67
+    "last_alert_time": "2026-12-24T20:43:47.051897+00:00",
+    "peak_value": 5.33
   },
   "radio_blackout": {
     "last_alert_time": null,
